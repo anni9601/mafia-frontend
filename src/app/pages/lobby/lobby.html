@@ -1,0 +1,10 @@
+<p>lobby works!</p>
+<h2>{{ session?.room }}</h2>
+@for (player of players; track player.name) {
+<p>{{player.name}}</p>
+}
+
+<!-- Moderator -->
+@if (session?.isModerator) {
+<button>Start Game</button>
+}

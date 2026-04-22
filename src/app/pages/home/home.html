@@ -1,0 +1,12 @@
+<div>
+  <!-- Create a new room -->
+  <h2>Create room</h2>
+  <input [(ngModel)]="moderatorName" placeholder="Your name" />
+  <button (click)="createRoom()">Create</button>
+
+  <!-- Join an existing room with room code-->
+  <h2>Join room</h2>
+  <input [(ngModel)]="playerName" placeholder="Your name" />
+  <input [(ngModel)]="roomCode" placeholder="Room code" />
+  <button (click)="joinRoom()">Join</button>
+</div>
